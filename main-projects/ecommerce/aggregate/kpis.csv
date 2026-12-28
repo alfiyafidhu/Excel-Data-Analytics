@@ -1,0 +1,17 @@
+metric,value
+source_records,200000
+Net Sales,97254019.6
+Gross Sales,110480444.68
+Profit Margin %,0.28856574181125155
+Total Profit,28064178.31
+Delivered and paid sales,54584346.59
+Return Rate %,0.05991491951037971
+Order Status Leakage %,0.12040433185344661
+Total Loss Amount,826136.11
+Loss Order Rate %,0.2350090459141263
+Loss Orders,43256
+Repeat Customer Rate %,0.8001745880812459
+Orders per customer,2.8691836448379604
+Average Order Value,528.3792851282998
+Total Orders,184061
+Total Customers,64151

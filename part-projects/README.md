@@ -1,14 +1,17 @@
-# Part Projects — Analytical Components
+# Part Projects
 
-These are documented components of the main projects, rather than separate standalone workbooks.
-
-| Component | Analytical focus | Evidence |
+| Project | Focus | Evidence |
 | --- | --- | --- |
-| Supply chain — commercial analysis | Sales, customer segments and geographic performance | [Original working PivotTable summary](https://github.com/alfiyafidhu/Supply-Chain-Data-Analysis/blob/main/screenshots/pivot-analysis.png) |
-| Supply chain — shipping analysis | Shipping mode, order status and delivery performance | [Original working PivotTable summary](https://github.com/alfiyafidhu/Supply-Chain-Data-Analysis/blob/main/screenshots/pivot-analysis.png) |
-| E-commerce — revenue and margin analysis | Net sales, profit, margin, monthly trends and category concentration | [Original dashboard](../main-projects/ecommerce/dashboard.png) |
-| E-commerce — order-value and operational analysis | Order distribution, loss-order rates and operational recommendations | [Case study and dashboard](../main-projects/ecommerce/README.md) |
+| [Data exploration](data-exploration/README.md) | Conditional calculations and data quality | Completed Excel exercise |
+| [Descriptive statistics](descriptive-statistics/README.md) | Summary statistics, filtering and Analysis ToolPak | Original practice workbook |
+| [Inventory dashboard](inventory-dashboard/README.md) | Product quantity, status, warehouse and city analysis | Saved aggregate pivot exports |
+| [Lookup-based sales model](lookup-sales-model/README.md) | Table/range lookups and sales-data enrichment | Verified workbook scope; original file withheld |
 
-The supply chain preview represents a working subset rather than full-dataset results. Standalone mini-project files will be added here when their original completed workbooks are available and reviewed.
+Training workbooks use fictional examples shared with permission. The inventory and lookup project originals include embedded data/caches or metadata and are not redistributed here. The verified workbook-derived aggregate exports and documentation demonstrate the work without exposing rows.
+
+## Main project components
+
+- [Supply chain commercial and shipping analysis](https://github.com/alfiyafidhu/Supply-Chain-Data-Analysis)
+- [E-commerce revenue, margin, and operational analysis](../main-projects/ecommerce/README.md)
 
 [Back to Excel portfolio](../README.md)

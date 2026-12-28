@@ -1,13 +1,19 @@
 # Excel Data Analytics Portfolio
 
-Practical business analytics using Microsoft Excel, Power Query, Power Pivot, DAX, PivotTables and dashboards.
+Applied business analytics and Excel training projects by Alfiya Fidhu. The portfolio includes interactive reporting, analytical workbooks, data preparation and Excel functions.
 
-## Portfolio
+## Main projects
 
-- [Main projects](main-projects/README.md): end-to-end commercial and operational analytics.
-- [Part projects](part-projects/README.md): analytical components and smaller projects.
-- [Tool-based projects](tool-based-projects/README.md): Excel-specific techniques and workflows.
+- [Supply Chain & Commercial Analytics](https://github.com/alfiyafidhu/Supply-Chain-Data-Analysis) — Excel, Power Query and MySQL; 180,519 source records, with dashboard results from a 65,752-row cleaned subset.
+- [E-Commerce Revenue, Profitability & Operational Performance Analysis](main-projects/ecommerce/README.md) — 200,000-record source, Power Query, Power Pivot, DAX, dashboard and verified aggregate outputs.
 
-The original published dashboard previews and case studies demonstrate project scope and results. Completed standalone workbooks will be included after verification and source-data review.
+## Practice and mini-projects
+
+- [Part projects](part-projects/README.md) — data exploration, descriptive statistics, lookup-based sales analysis and inventory reporting.
+- [Tool-based projects](tool-based-projects/README.md) — formulas, lookup methods, PivotTables, PivotCharts and data-cleaning exercises.
+
+Training workbooks use fictional practice data and are shared with permission. Local computer paths and editing-account metadata were removed from the public copies; example email addresses were substituted with non-deliverable placeholders. The main project source data and interactive workbooks are not redistributed because they contain row-level customer data. Aggregate outputs are provided instead.
+
+Open the individual READMEs for scope, files and limitations.
 
 [Professional profile](https://github.com/alfiyafidhu)

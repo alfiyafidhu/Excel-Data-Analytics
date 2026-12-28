@@ -1,25 +1,10 @@
 # Main Projects
 
-## Supply Chain & Commercial Analytics
+| Project | Tools | Published evidence |
+| --- | --- | --- |
+| [Supply Chain & Commercial Analytics](https://github.com/alfiyafidhu/Supply-Chain-Data-Analysis) | Excel, Power Query, MySQL | Source and cleaned-row counts; cached dashboard KPIs; monthly, segment and shipping summaries |
+| [E-Commerce Revenue, Profitability & Operational Performance Analysis](ecommerce/README.md) | Excel, Power Query, Power Pivot, DAX | Original dashboard preview, verified saved-workbook KPI and pivot exports |
 
-**Tools:** Excel, MySQL, Power Query
-
-An end-to-end commercial and operational analysis of a 180,519-record source dataset, covering revenue drivers, profitability, customer segments, geographic trends and delivery risk.
-
-- [Project case study](https://github.com/alfiyafidhu/Supply-Chain-Data-Analysis)
-- [Original working PivotTable analysis](https://github.com/alfiyafidhu/Supply-Chain-Data-Analysis/blob/main/screenshots/pivot-analysis.png)
-
-**Published artifacts:** project methodology and a working analysis preview. Final Excel workbook and SQL scripts are pending review.
-
-## E-Commerce Revenue, Profitability & Operational Performance Analysis
-
-**Tools:** Excel, Power Query, Power Pivot, DAX
-
-A dashboard-based analysis of recorded sales, profit margins, discount effectiveness, segment performance and order leakage. The published dashboard displays 200,000 orders; the case study records 24 analytical measures.
-
-- [Project case study](ecommerce/README.md)
-- [Original dashboard](ecommerce/dashboard.png)
-
-**Published artifacts:** project methodology, aggregate dashboard preview and interpretation. Reproducible workbook and exact measure definitions are pending review.
+The source workbooks contain embedded transactional/customer data and are retained privately. The supply chain project remains in its original dedicated repository rather than being duplicated here.
 
 [Back to Excel portfolio](../README.md)
